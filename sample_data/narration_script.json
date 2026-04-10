@@ -1,0 +1,18 @@
+{
+  "insertions": [
+    {
+      "insertion_id": "NAR-01",
+      "after_candidate_id": "CAND-03",
+      "reason": "맥락 연결",
+      "style": "connective",
+      "korean_text": "이 장면 이후 상황이 급변하며 관객의 집중이 높아집니다."
+    },
+    {
+      "insertion_id": "NAR-02",
+      "after_candidate_id": "CAND-07",
+      "reason": "핵심 해설",
+      "style": "explanatory",
+      "korean_text": "여기서 제시된 수치가 이번 프로젝트의 성과를 보여줍니다."
+    }
+  ]
+}
