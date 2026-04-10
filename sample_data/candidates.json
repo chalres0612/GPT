@@ -1,0 +1,272 @@
+[
+  {
+    "candidate_id": "CAND-01",
+    "start_time": "00:00:00",
+    "end_time": "00:00:19",
+    "duration": 19,
+    "thumbnail_path": "sample_data/thumbnails/cand_01.png",
+    "summary_short": "핵심 장면 1: 주요 이벤트 요약과 시각 포인트.",
+    "summary_dialogue": "대사 요약 1: 발표자와 인터뷰이의 핵심 멘트.",
+    "emotion_tags": [
+      "긴장",
+      "집중"
+    ],
+    "function_tags": [
+      "hook",
+      "context"
+    ],
+    "importance_scores": {
+      "story": 0.49,
+      "dialogue": 0.5,
+      "emotion": 0.47,
+      "visual": 0.61
+    },
+    "story": 0.49,
+    "dialogue": 0.5,
+    "emotion": 0.47,
+    "visual": 0.61
+  },
+  {
+    "candidate_id": "CAND-02",
+    "start_time": "00:00:26",
+    "end_time": "00:00:46",
+    "duration": 20,
+    "thumbnail_path": "sample_data/thumbnails/cand_02.png",
+    "summary_short": "핵심 장면 2: 주요 이벤트 요약과 시각 포인트.",
+    "summary_dialogue": "대사 요약 2: 발표자와 인터뷰이의 핵심 멘트.",
+    "emotion_tags": [
+      "환호",
+      "몰입"
+    ],
+    "function_tags": [
+      "hook",
+      "context"
+    ],
+    "importance_scores": {
+      "story": 0.53,
+      "dialogue": 0.6,
+      "emotion": 0.59,
+      "visual": 0.72
+    },
+    "story": 0.53,
+    "dialogue": 0.6,
+    "emotion": 0.59,
+    "visual": 0.72
+  },
+  {
+    "candidate_id": "CAND-03",
+    "start_time": "00:00:52",
+    "end_time": "00:01:13",
+    "duration": 21,
+    "thumbnail_path": "sample_data/thumbnails/cand_03.png",
+    "summary_short": "핵심 장면 3: 주요 이벤트 요약과 시각 포인트.",
+    "summary_dialogue": "대사 요약 3: 발표자와 인터뷰이의 핵심 멘트.",
+    "emotion_tags": [
+      "긴장",
+      "집중"
+    ],
+    "function_tags": [
+      "highlight",
+      "transition"
+    ],
+    "importance_scores": {
+      "story": 0.57,
+      "dialogue": 0.7,
+      "emotion": 0.71,
+      "visual": 0.5
+    },
+    "story": 0.57,
+    "dialogue": 0.7,
+    "emotion": 0.71,
+    "visual": 0.5
+  },
+  {
+    "candidate_id": "CAND-04",
+    "start_time": "00:01:18",
+    "end_time": "00:01:36",
+    "duration": 18,
+    "thumbnail_path": "sample_data/thumbnails/cand_04.png",
+    "summary_short": "핵심 장면 4: 주요 이벤트 요약과 시각 포인트.",
+    "summary_dialogue": "대사 요약 4: 발표자와 인터뷰이의 핵심 멘트.",
+    "emotion_tags": [
+      "환호",
+      "몰입"
+    ],
+    "function_tags": [
+      "hook",
+      "context"
+    ],
+    "importance_scores": {
+      "story": 0.61,
+      "dialogue": 0.8,
+      "emotion": 0.35,
+      "visual": 0.61
+    },
+    "story": 0.61,
+    "dialogue": 0.8,
+    "emotion": 0.35,
+    "visual": 0.61
+  },
+  {
+    "candidate_id": "CAND-05",
+    "start_time": "00:01:44",
+    "end_time": "00:02:03",
+    "duration": 19,
+    "thumbnail_path": "sample_data/thumbnails/cand_05.png",
+    "summary_short": "핵심 장면 5: 주요 이벤트 요약과 시각 포인트.",
+    "summary_dialogue": "대사 요약 5: 발표자와 인터뷰이의 핵심 멘트.",
+    "emotion_tags": [
+      "긴장",
+      "집중"
+    ],
+    "function_tags": [
+      "hook",
+      "context"
+    ],
+    "importance_scores": {
+      "story": 0.65,
+      "dialogue": 0.4,
+      "emotion": 0.47,
+      "visual": 0.72
+    },
+    "story": 0.65,
+    "dialogue": 0.4,
+    "emotion": 0.47,
+    "visual": 0.72
+  },
+  {
+    "candidate_id": "CAND-06",
+    "start_time": "00:02:10",
+    "end_time": "00:02:30",
+    "duration": 20,
+    "thumbnail_path": "sample_data/thumbnails/cand_06.png",
+    "summary_short": "핵심 장면 6: 주요 이벤트 요약과 시각 포인트.",
+    "summary_dialogue": "대사 요약 6: 발표자와 인터뷰이의 핵심 멘트.",
+    "emotion_tags": [
+      "환호",
+      "몰입"
+    ],
+    "function_tags": [
+      "highlight",
+      "transition"
+    ],
+    "importance_scores": {
+      "story": 0.69,
+      "dialogue": 0.5,
+      "emotion": 0.59,
+      "visual": 0.5
+    },
+    "story": 0.69,
+    "dialogue": 0.5,
+    "emotion": 0.59,
+    "visual": 0.5
+  },
+  {
+    "candidate_id": "CAND-07",
+    "start_time": "00:02:36",
+    "end_time": "00:02:57",
+    "duration": 21,
+    "thumbnail_path": "sample_data/thumbnails/cand_07.png",
+    "summary_short": "핵심 장면 7: 주요 이벤트 요약과 시각 포인트.",
+    "summary_dialogue": "대사 요약 7: 발표자와 인터뷰이의 핵심 멘트.",
+    "emotion_tags": [
+      "긴장",
+      "집중"
+    ],
+    "function_tags": [
+      "hook",
+      "context"
+    ],
+    "importance_scores": {
+      "story": 0.73,
+      "dialogue": 0.6,
+      "emotion": 0.71,
+      "visual": 0.61
+    },
+    "story": 0.73,
+    "dialogue": 0.6,
+    "emotion": 0.71,
+    "visual": 0.61
+  },
+  {
+    "candidate_id": "CAND-08",
+    "start_time": "00:03:02",
+    "end_time": "00:03:20",
+    "duration": 18,
+    "thumbnail_path": "sample_data/thumbnails/cand_08.png",
+    "summary_short": "핵심 장면 8: 주요 이벤트 요약과 시각 포인트.",
+    "summary_dialogue": "대사 요약 8: 발표자와 인터뷰이의 핵심 멘트.",
+    "emotion_tags": [
+      "환호",
+      "몰입"
+    ],
+    "function_tags": [
+      "hook",
+      "context"
+    ],
+    "importance_scores": {
+      "story": 0.77,
+      "dialogue": 0.7,
+      "emotion": 0.35,
+      "visual": 0.72
+    },
+    "story": 0.77,
+    "dialogue": 0.7,
+    "emotion": 0.35,
+    "visual": 0.72
+  },
+  {
+    "candidate_id": "CAND-09",
+    "start_time": "00:03:28",
+    "end_time": "00:03:47",
+    "duration": 19,
+    "thumbnail_path": "sample_data/thumbnails/cand_09.png",
+    "summary_short": "핵심 장면 9: 주요 이벤트 요약과 시각 포인트.",
+    "summary_dialogue": "대사 요약 9: 발표자와 인터뷰이의 핵심 멘트.",
+    "emotion_tags": [
+      "긴장",
+      "집중"
+    ],
+    "function_tags": [
+      "highlight",
+      "transition"
+    ],
+    "importance_scores": {
+      "story": 0.81,
+      "dialogue": 0.8,
+      "emotion": 0.47,
+      "visual": 0.5
+    },
+    "story": 0.81,
+    "dialogue": 0.8,
+    "emotion": 0.47,
+    "visual": 0.5
+  },
+  {
+    "candidate_id": "CAND-10",
+    "start_time": "00:03:54",
+    "end_time": "00:04:14",
+    "duration": 20,
+    "thumbnail_path": "sample_data/thumbnails/cand_10.png",
+    "summary_short": "핵심 장면 10: 주요 이벤트 요약과 시각 포인트.",
+    "summary_dialogue": "대사 요약 10: 발표자와 인터뷰이의 핵심 멘트.",
+    "emotion_tags": [
+      "환호",
+      "몰입"
+    ],
+    "function_tags": [
+      "hook",
+      "context"
+    ],
+    "importance_scores": {
+      "story": 0.85,
+      "dialogue": 0.4,
+      "emotion": 0.59,
+      "visual": 0.61
+    },
+    "story": 0.85,
+    "dialogue": 0.4,
+    "emotion": 0.59,
+    "visual": 0.61
+  }
+]

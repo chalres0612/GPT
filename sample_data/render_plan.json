@@ -1,0 +1,24 @@
+{
+  "timeline": [
+    {
+      "order": 1,
+      "type": "segment",
+      "candidate_id": "CAND-01"
+    },
+    {
+      "order": 2,
+      "type": "segment",
+      "candidate_id": "CAND-03"
+    },
+    {
+      "order": 3,
+      "type": "narration",
+      "insertion_id": "NAR-01"
+    },
+    {
+      "order": 4,
+      "type": "segment",
+      "candidate_id": "CAND-05"
+    }
+  ]
+}

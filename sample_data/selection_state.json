@@ -1,0 +1,42 @@
+[
+  {
+    "candidate_id": "CAND-01",
+    "decision": "hold"
+  },
+  {
+    "candidate_id": "CAND-02",
+    "decision": "drop"
+  },
+  {
+    "candidate_id": "CAND-03",
+    "decision": "keep"
+  },
+  {
+    "candidate_id": "CAND-04",
+    "decision": "hold"
+  },
+  {
+    "candidate_id": "CAND-05",
+    "decision": "drop"
+  },
+  {
+    "candidate_id": "CAND-06",
+    "decision": "keep"
+  },
+  {
+    "candidate_id": "CAND-07",
+    "decision": "hold"
+  },
+  {
+    "candidate_id": "CAND-08",
+    "decision": "drop"
+  },
+  {
+    "candidate_id": "CAND-09",
+    "decision": "keep"
+  },
+  {
+    "candidate_id": "CAND-10",
+    "decision": "hold"
+  }
+]
